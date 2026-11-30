@@ -178,5 +178,29 @@
     "product_id": "alen-breathesmart-75i",
     "category": "Full Product Review",
     "date": "2026-11-29"
+  },
+  {
+    "slug": "alen-breathesmart-45i-cadr-review",
+    "title": "Alen BreatheSmart 45i Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "alen-breathesmart-45i",
+    "category": "Full Product Review",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "medify-ma-50-cadr-review",
+    "title": "Medify MA-50 Medical Grade Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "medify-ma-50",
+    "category": "Full Product Review",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "medify-ma-40-cadr-review",
+    "title": "Medify MA-40 True HEPA H13 Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "medify-ma-40",
+    "category": "Full Product Review",
+    "date": "2026-11-30"
   }
 ]
