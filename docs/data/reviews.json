@@ -202,5 +202,29 @@
     "product_id": "medify-ma-40",
     "category": "Full Product Review",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "medify-ma-25-cadr-review",
+    "title": "Medify MA-25 Dual Intake Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "medify-ma-25",
+    "category": "Full Product Review",
+    "date": "2026-12-01"
+  },
+  {
+    "slug": "rabbit-air-a3-cadr-review",
+    "title": "Rabbit Air A3 Ultra Quiet Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "rabbit-air-a3",
+    "category": "Full Product Review",
+    "date": "2026-12-01"
+  },
+  {
+    "slug": "dyson-big-quiet-bp03-cadr-review",
+    "title": "Dyson Purifier Big+Quiet Formaldehyde BP03 Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "dyson-big-quiet-bp03",
+    "category": "Full Product Review",
+    "date": "2026-12-01"
   }
 ]

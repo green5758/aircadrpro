@@ -11,6 +11,7 @@
     "coway-airmega-400-cadr-review",
     "coway-airmega-ap-1512hh-cadr-review",
     "coway-airmega-prox-cadr-review",
+    "dyson-big-quiet-bp03-cadr-review",
     "iqair-healthpro-plus-cadr-review",
     "levoit-core-300s-cadr-review",
     "levoit-core-400s-cadr-review",
@@ -18,13 +19,15 @@
     "levoit-everestair-cadr-review",
     "levoit-vital-200s-cadr-review",
     "medify-ma-112-cadr-review",
+    "medify-ma-25-cadr-review",
     "medify-ma-40-cadr-review",
     "medify-ma-50-cadr-review",
+    "rabbit-air-a3-cadr-review",
     "winix-5300-2-cadr-review",
     "winix-5500-2-cadr-review",
     "winix-9800-cadr-review",
     "winix-am80-cadr-review"
   ],
-  "total_runs": 8,
-  "last_run": "2026-11-30"
+  "total_runs": 9,
+  "last_run": "2026-12-01"
 }
