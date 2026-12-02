@@ -226,5 +226,29 @@
     "product_id": "dyson-big-quiet-bp03",
     "category": "Full Product Review",
     "date": "2026-12-01"
+  },
+  {
+    "slug": "dyson-purifier-cool-tp07-cadr-review",
+    "title": "Dyson Purifier Cool TP07 Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "dyson-purifier-cool-tp07",
+    "category": "Full Product Review",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "shark-neverchange-max-cadr-review",
+    "title": "Shark NeverChange Air Purifier MAX Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "shark-neverchange-max",
+    "category": "Full Product Review",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "airdoctor-3500-cadr-review",
+    "title": "AirDoctor 3500 UltraHEPA Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "airdoctor-3500",
+    "category": "Full Product Review",
+    "date": "2026-12-02"
   }
 ]
