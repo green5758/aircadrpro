@@ -1,6 +1,7 @@
 {
   "published_slugs": [
     "airdoctor-3500-cadr-review",
+    "airdoctor-5500-cadr-review",
     "alen-breathesmart-45i-cadr-review",
     "alen-breathesmart-75i-cadr-review",
     "austin-air-healthmate-plus-cadr-review",
@@ -14,6 +15,8 @@
     "coway-airmega-prox-cadr-review",
     "dyson-big-quiet-bp03-cadr-review",
     "dyson-purifier-cool-tp07-cadr-review",
+    "honeywell-hpa300-cadr-review",
+    "honeywell-insight-hpa5300b-cadr-review",
     "iqair-healthpro-plus-cadr-review",
     "levoit-core-300s-cadr-review",
     "levoit-core-400s-cadr-review",
@@ -31,6 +34,6 @@
     "winix-9800-cadr-review",
     "winix-am80-cadr-review"
   ],
-  "total_runs": 10,
-  "last_run": "2026-12-02"
+  "total_runs": 11,
+  "last_run": "2026-12-03"
 }

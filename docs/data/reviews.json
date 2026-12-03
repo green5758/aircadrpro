@@ -250,5 +250,29 @@
     "product_id": "airdoctor-3500",
     "category": "Full Product Review",
     "date": "2026-12-02"
+  },
+  {
+    "slug": "airdoctor-5500-cadr-review",
+    "title": "AirDoctor 5500 Commercial UltraHEPA Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "airdoctor-5500",
+    "category": "Full Product Review",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "honeywell-hpa300-cadr-review",
+    "title": "Honeywell HPA300 True HEPA Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "honeywell-hpa300",
+    "category": "Full Product Review",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "honeywell-insight-hpa5300b-cadr-review",
+    "title": "Honeywell InSight HPA5300B Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "honeywell-insight-hpa5300b",
+    "category": "Full Product Review",
+    "date": "2026-12-03"
   }
 ]
