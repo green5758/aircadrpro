@@ -274,5 +274,29 @@
     "product_id": "honeywell-insight-hpa5300b",
     "category": "Full Product Review",
     "date": "2026-12-03"
+  },
+  {
+    "slug": "oransi-mod-plus-cadr-review",
+    "title": "Oransi Mod+ HEPA Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "oransi-mod-plus",
+    "category": "Full Product Review",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "puroair-240-cadr-review",
+    "title": "PuroAir 240 HEPA 14 Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "puroair-240",
+    "category": "Full Product Review",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "puroair-400-cadr-review",
+    "title": "PuroAir 400 Large Room HEPA 14 Review (2026): Real CADR, Noise & 5-Year Filter Cost",
+    "type": "standalone",
+    "product_id": "puroair-400",
+    "category": "Full Product Review",
+    "date": "2026-12-04"
   }
 ]

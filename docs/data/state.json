@@ -27,6 +27,9 @@
     "medify-ma-25-cadr-review",
     "medify-ma-40-cadr-review",
     "medify-ma-50-cadr-review",
+    "oransi-mod-plus-cadr-review",
+    "puroair-240-cadr-review",
+    "puroair-400-cadr-review",
     "rabbit-air-a3-cadr-review",
     "shark-neverchange-max-cadr-review",
     "winix-5300-2-cadr-review",
@@ -34,6 +37,6 @@
     "winix-9800-cadr-review",
     "winix-am80-cadr-review"
   ],
-  "total_runs": 11,
-  "last_run": "2026-12-03"
+  "total_runs": 12,
+  "last_run": "2026-12-04"
 }
