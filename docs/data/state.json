@@ -11,7 +11,9 @@
     "blueair-healthprotect-7470i-cadr-review",
     "coway-airmega-250-cadr-review",
     "coway-airmega-400-cadr-review",
+    "coway-airmega-400-wildfire-smoke-pm25-test",
     "coway-airmega-ap-1512hh-cadr-review",
+    "coway-airmega-ap-1512hh-wildfire-smoke-pm25-test",
     "coway-airmega-prox-cadr-review",
     "dyson-big-quiet-bp03-cadr-review",
     "dyson-purifier-cool-tp07-cadr-review",
@@ -34,9 +36,10 @@
     "shark-neverchange-max-cadr-review",
     "winix-5300-2-cadr-review",
     "winix-5500-2-cadr-review",
+    "winix-5500-2-wildfire-smoke-pm25-test",
     "winix-9800-cadr-review",
     "winix-am80-cadr-review"
   ],
-  "total_runs": 12,
-  "last_run": "2026-12-04"
+  "total_runs": 13,
+  "last_run": "2026-12-05"
 }

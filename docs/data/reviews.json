@@ -298,5 +298,32 @@
     "product_id": "puroair-400",
     "category": "Full Product Review",
     "date": "2026-12-04"
+  },
+  {
+    "slug": "coway-airmega-ap-1512hh-wildfire-smoke-pm25-test",
+    "title": "Coway Airmega AP-1512HH Mighty for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "coway-airmega-ap-1512hh",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-05",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "coway-airmega-400-wildfire-smoke-pm25-test",
+    "title": "Coway Airmega 400 for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "coway-airmega-400",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-05",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "winix-5500-2-wildfire-smoke-pm25-test",
+    "title": "Winix 5500-2 True HEPA for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "winix-5500-2",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-05",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
