@@ -6,6 +6,7 @@
     "alen-breathesmart-75i-cadr-review",
     "austin-air-healthmate-plus-cadr-review",
     "blueair-blue-pure-211i-max-cadr-review",
+    "blueair-blue-pure-211i-max-wildfire-smoke-pm25-test",
     "blueair-blue-pure-311i-max-cadr-review",
     "blueair-blue-pure-411i-max-cadr-review",
     "blueair-healthprotect-7470i-cadr-review",
@@ -23,8 +24,10 @@
     "levoit-core-300s-cadr-review",
     "levoit-core-400s-cadr-review",
     "levoit-core-600s-cadr-review",
+    "levoit-core-600s-wildfire-smoke-pm25-test",
     "levoit-everestair-cadr-review",
     "levoit-vital-200s-cadr-review",
+    "levoit-vital-200s-wildfire-smoke-pm25-test",
     "medify-ma-112-cadr-review",
     "medify-ma-25-cadr-review",
     "medify-ma-40-cadr-review",
@@ -40,6 +43,6 @@
     "winix-9800-cadr-review",
     "winix-am80-cadr-review"
   ],
-  "total_runs": 13,
-  "last_run": "2026-12-05"
+  "total_runs": 14,
+  "last_run": "2026-12-06"
 }
