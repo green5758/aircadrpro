@@ -352,5 +352,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-06",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "iqair-healthpro-plus-wildfire-smoke-pm25-test",
+    "title": "IQAir HealthPro Plus for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "iqair-healthpro-plus",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-08",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "medify-ma-112-wildfire-smoke-pm25-test",
+    "title": "Medify MA-112 Medical Grade for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "medify-ma-112",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-08",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "coway-airmega-250-wildfire-smoke-pm25-test",
+    "title": "Coway Airmega 250 for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "coway-airmega-250",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-08",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
