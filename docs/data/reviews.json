@@ -406,5 +406,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-09",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "winix-9800-wildfire-smoke-pm25-test",
+    "title": "Winix 9800 4-Stage Smart for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "winix-9800",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-10",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "levoit-core-300s-wildfire-smoke-pm25-test",
+    "title": "Levoit Core 300S Smart for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "levoit-core-300s",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-10",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "levoit-core-400s-wildfire-smoke-pm25-test",
+    "title": "Levoit Core 400S Smart for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "levoit-core-400s",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-10",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]

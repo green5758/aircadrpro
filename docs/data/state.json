@@ -25,7 +25,9 @@
     "iqair-healthpro-plus-cadr-review",
     "iqair-healthpro-plus-wildfire-smoke-pm25-test",
     "levoit-core-300s-cadr-review",
+    "levoit-core-300s-wildfire-smoke-pm25-test",
     "levoit-core-400s-cadr-review",
+    "levoit-core-400s-wildfire-smoke-pm25-test",
     "levoit-core-600s-cadr-review",
     "levoit-core-600s-wildfire-smoke-pm25-test",
     "levoit-everestair-cadr-review",
@@ -46,9 +48,10 @@
     "winix-5500-2-cadr-review",
     "winix-5500-2-wildfire-smoke-pm25-test",
     "winix-9800-cadr-review",
+    "winix-9800-wildfire-smoke-pm25-test",
     "winix-am80-cadr-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 16,
-  "last_run": "2026-12-09"
+  "total_runs": 17,
+  "last_run": "2026-12-10"
 }
