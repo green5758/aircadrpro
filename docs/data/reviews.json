@@ -433,5 +433,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-10",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "levoit-everestair-wildfire-smoke-pm25-test",
+    "title": "Levoit EverestAir Smart for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "levoit-everestair",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-11",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "blueair-blue-pure-311i-max-wildfire-smoke-pm25-test",
+    "title": "Blueair Blue Pure 311i Max for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "blueair-blue-pure-311i-max",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-11",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "blueair-blue-pure-411i-max-wildfire-smoke-pm25-test",
+    "title": "Blueair Blue Pure 411i Max for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "blueair-blue-pure-411i-max",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-11",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
