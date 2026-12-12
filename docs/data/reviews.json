@@ -460,5 +460,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-11",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "blueair-healthprotect-7470i-wildfire-smoke-pm25-test",
+    "title": "Blueair HealthProtect 7470i for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "blueair-healthprotect-7470i",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-12",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "austin-air-healthmate-plus-wildfire-smoke-pm25-test",
+    "title": "Austin Air HealthMate Plus for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "austin-air-healthmate-plus",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-12",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "alen-breathesmart-75i-wildfire-smoke-pm25-test",
+    "title": "Alen BreatheSmart 75i for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "alen-breathesmart-75i",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-12",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
