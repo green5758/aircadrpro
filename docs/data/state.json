@@ -3,6 +3,7 @@
     "airdoctor-3500-cadr-review",
     "airdoctor-5500-cadr-review",
     "alen-breathesmart-45i-cadr-review",
+    "alen-breathesmart-45i-wildfire-smoke-pm25-test",
     "alen-breathesmart-75i-cadr-review",
     "alen-breathesmart-75i-wildfire-smoke-pm25-test",
     "austin-air-healthmate-plus-cadr-review",
@@ -43,7 +44,9 @@
     "medify-ma-112-wildfire-smoke-pm25-test",
     "medify-ma-25-cadr-review",
     "medify-ma-40-cadr-review",
+    "medify-ma-40-wildfire-smoke-pm25-test",
     "medify-ma-50-cadr-review",
+    "medify-ma-50-wildfire-smoke-pm25-test",
     "oransi-mod-plus-cadr-review",
     "puroair-240-cadr-review",
     "puroair-400-cadr-review",
@@ -58,6 +61,6 @@
     "winix-am80-cadr-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 19,
-  "last_run": "2026-12-12"
+  "total_runs": 20,
+  "last_run": "2026-12-13"
 }
