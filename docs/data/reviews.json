@@ -514,5 +514,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-13",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "medify-ma-25-wildfire-smoke-pm25-test",
+    "title": "Medify MA-25 Dual Intake for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "medify-ma-25",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-15",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "rabbit-air-a3-wildfire-smoke-pm25-test",
+    "title": "Rabbit Air A3 Ultra Quiet for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "rabbit-air-a3",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-15",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "dyson-big-quiet-bp03-wildfire-smoke-pm25-test",
+    "title": "Dyson Purifier Big+Quiet Formaldehyde BP03 for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "dyson-big-quiet-bp03",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-15",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
