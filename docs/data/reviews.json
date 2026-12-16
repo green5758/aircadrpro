@@ -541,5 +541,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-15",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "dyson-purifier-cool-tp07-wildfire-smoke-pm25-test",
+    "title": "Dyson Purifier Cool TP07 for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "dyson-purifier-cool-tp07",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-16",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "shark-neverchange-max-wildfire-smoke-pm25-test",
+    "title": "Shark NeverChange Air Purifier MAX for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "shark-neverchange-max",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-16",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "airdoctor-3500-wildfire-smoke-pm25-test",
+    "title": "AirDoctor 3500 UltraHEPA for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "airdoctor-3500",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-16",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
