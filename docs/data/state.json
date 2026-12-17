@@ -55,8 +55,11 @@
     "medify-ma-50-cadr-review",
     "medify-ma-50-wildfire-smoke-pm25-test",
     "oransi-mod-plus-cadr-review",
+    "oransi-mod-plus-wildfire-smoke-pm25-test",
     "puroair-240-cadr-review",
+    "puroair-240-wildfire-smoke-pm25-test",
     "puroair-400-cadr-review",
+    "puroair-400-wildfire-smoke-pm25-test",
     "rabbit-air-a3-cadr-review",
     "rabbit-air-a3-wildfire-smoke-pm25-test",
     "shark-neverchange-max-cadr-review",
@@ -70,6 +73,6 @@
     "winix-am80-cadr-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 23,
-  "last_run": "2026-12-16"
+  "total_runs": 24,
+  "last_run": "2026-12-17"
 }

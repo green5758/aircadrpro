@@ -595,5 +595,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-16",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "oransi-mod-plus-wildfire-smoke-pm25-test",
+    "title": "Oransi Mod+ HEPA for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "oransi-mod-plus",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-17",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "puroair-240-wildfire-smoke-pm25-test",
+    "title": "PuroAir 240 HEPA 14 for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "puroair-240",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-17",
+    "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "puroair-400-wildfire-smoke-pm25-test",
+    "title": "PuroAir 400 Large Room HEPA 14 for Wildfire Smoke & PM2.5: CADR Stress Test",
+    "type": "scenario",
+    "product_id": "puroair-400",
+    "category": "Wildfire Smoke & Hazardous AQI (>150)",
+    "date": "2026-12-17",
+    "scenario_slug": "wildfire-smoke-pm25-test"
   }
 ]
