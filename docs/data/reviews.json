@@ -622,5 +622,32 @@
     "category": "Wildfire Smoke & Hazardous AQI (>150)",
     "date": "2026-12-17",
     "scenario_slug": "wildfire-smoke-pm25-test"
+  },
+  {
+    "slug": "coway-airmega-ap-1512hh-pet-hair-dander-odor-review",
+    "title": "Coway Airmega AP-1512HH Mighty for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "coway-airmega-ap-1512hh",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-18",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "coway-airmega-400-pet-hair-dander-odor-review",
+    "title": "Coway Airmega 400 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "coway-airmega-400",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-18",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "winix-5500-2-pet-hair-dander-odor-review",
+    "title": "Winix 5500-2 True HEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "winix-5500-2",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-18",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]

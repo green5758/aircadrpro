@@ -21,8 +21,10 @@
     "coway-airmega-250-cadr-review",
     "coway-airmega-250-wildfire-smoke-pm25-test",
     "coway-airmega-400-cadr-review",
+    "coway-airmega-400-pet-hair-dander-odor-review",
     "coway-airmega-400-wildfire-smoke-pm25-test",
     "coway-airmega-ap-1512hh-cadr-review",
+    "coway-airmega-ap-1512hh-pet-hair-dander-odor-review",
     "coway-airmega-ap-1512hh-wildfire-smoke-pm25-test",
     "coway-airmega-prox-cadr-review",
     "coway-airmega-prox-wildfire-smoke-pm25-test",
@@ -67,12 +69,13 @@
     "winix-5300-2-cadr-review",
     "winix-5300-2-wildfire-smoke-pm25-test",
     "winix-5500-2-cadr-review",
+    "winix-5500-2-pet-hair-dander-odor-review",
     "winix-5500-2-wildfire-smoke-pm25-test",
     "winix-9800-cadr-review",
     "winix-9800-wildfire-smoke-pm25-test",
     "winix-am80-cadr-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 24,
-  "last_run": "2026-12-17"
+  "total_runs": 25,
+  "last_run": "2026-12-18"
 }
