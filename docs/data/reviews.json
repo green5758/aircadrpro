@@ -649,5 +649,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-18",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "levoit-core-600s-pet-hair-dander-odor-review",
+    "title": "Levoit Core 600S Smart for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "levoit-core-600s",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-19",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "blueair-blue-pure-211i-max-pet-hair-dander-odor-review",
+    "title": "Blueair Blue Pure 211i Max for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "blueair-blue-pure-211i-max",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-19",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "levoit-vital-200s-pet-hair-dander-odor-review",
+    "title": "Levoit Vital 200S Smart for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "levoit-vital-200s",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-19",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]

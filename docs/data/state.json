@@ -11,6 +11,7 @@
     "austin-air-healthmate-plus-cadr-review",
     "austin-air-healthmate-plus-wildfire-smoke-pm25-test",
     "blueair-blue-pure-211i-max-cadr-review",
+    "blueair-blue-pure-211i-max-pet-hair-dander-odor-review",
     "blueair-blue-pure-211i-max-wildfire-smoke-pm25-test",
     "blueair-blue-pure-311i-max-cadr-review",
     "blueair-blue-pure-311i-max-wildfire-smoke-pm25-test",
@@ -43,10 +44,12 @@
     "levoit-core-400s-cadr-review",
     "levoit-core-400s-wildfire-smoke-pm25-test",
     "levoit-core-600s-cadr-review",
+    "levoit-core-600s-pet-hair-dander-odor-review",
     "levoit-core-600s-wildfire-smoke-pm25-test",
     "levoit-everestair-cadr-review",
     "levoit-everestair-wildfire-smoke-pm25-test",
     "levoit-vital-200s-cadr-review",
+    "levoit-vital-200s-pet-hair-dander-odor-review",
     "levoit-vital-200s-wildfire-smoke-pm25-test",
     "medify-ma-112-cadr-review",
     "medify-ma-112-wildfire-smoke-pm25-test",
@@ -76,6 +79,6 @@
     "winix-am80-cadr-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 25,
-  "last_run": "2026-12-18"
+  "total_runs": 26,
+  "last_run": "2026-12-19"
 }
