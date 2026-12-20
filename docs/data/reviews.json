@@ -676,5 +676,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-19",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "iqair-healthpro-plus-pet-hair-dander-odor-review",
+    "title": "IQAir HealthPro Plus for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "iqair-healthpro-plus",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-20",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "medify-ma-112-pet-hair-dander-odor-review",
+    "title": "Medify MA-112 Medical Grade for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "medify-ma-112",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-20",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "coway-airmega-250-pet-hair-dander-odor-review",
+    "title": "Coway Airmega 250 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "coway-airmega-250",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-20",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]

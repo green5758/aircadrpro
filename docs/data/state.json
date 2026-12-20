@@ -20,6 +20,7 @@
     "blueair-healthprotect-7470i-cadr-review",
     "blueair-healthprotect-7470i-wildfire-smoke-pm25-test",
     "coway-airmega-250-cadr-review",
+    "coway-airmega-250-pet-hair-dander-odor-review",
     "coway-airmega-250-wildfire-smoke-pm25-test",
     "coway-airmega-400-cadr-review",
     "coway-airmega-400-pet-hair-dander-odor-review",
@@ -38,6 +39,7 @@
     "honeywell-insight-hpa5300b-cadr-review",
     "honeywell-insight-hpa5300b-wildfire-smoke-pm25-test",
     "iqair-healthpro-plus-cadr-review",
+    "iqair-healthpro-plus-pet-hair-dander-odor-review",
     "iqair-healthpro-plus-wildfire-smoke-pm25-test",
     "levoit-core-300s-cadr-review",
     "levoit-core-300s-wildfire-smoke-pm25-test",
@@ -52,6 +54,7 @@
     "levoit-vital-200s-pet-hair-dander-odor-review",
     "levoit-vital-200s-wildfire-smoke-pm25-test",
     "medify-ma-112-cadr-review",
+    "medify-ma-112-pet-hair-dander-odor-review",
     "medify-ma-112-wildfire-smoke-pm25-test",
     "medify-ma-25-cadr-review",
     "medify-ma-25-wildfire-smoke-pm25-test",
@@ -79,6 +82,6 @@
     "winix-am80-cadr-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 26,
-  "last_run": "2026-12-19"
+  "total_runs": 27,
+  "last_run": "2026-12-20"
 }
