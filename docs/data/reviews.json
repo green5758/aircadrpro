@@ -703,5 +703,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-20",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "coway-airmega-prox-pet-hair-dander-odor-review",
+    "title": "Coway Airmega ProX for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "coway-airmega-prox",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-21",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "winix-5300-2-pet-hair-dander-odor-review",
+    "title": "Winix 5300-2 True HEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "winix-5300-2",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-21",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "winix-am80-pet-hair-dander-odor-review",
+    "title": "Winix AM80 True HEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "winix-am80",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-21",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]
