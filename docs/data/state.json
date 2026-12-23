@@ -14,8 +14,10 @@
     "blueair-blue-pure-211i-max-pet-hair-dander-odor-review",
     "blueair-blue-pure-211i-max-wildfire-smoke-pm25-test",
     "blueair-blue-pure-311i-max-cadr-review",
+    "blueair-blue-pure-311i-max-pet-hair-dander-odor-review",
     "blueair-blue-pure-311i-max-wildfire-smoke-pm25-test",
     "blueair-blue-pure-411i-max-cadr-review",
+    "blueair-blue-pure-411i-max-pet-hair-dander-odor-review",
     "blueair-blue-pure-411i-max-wildfire-smoke-pm25-test",
     "blueair-healthprotect-7470i-cadr-review",
     "blueair-healthprotect-7470i-wildfire-smoke-pm25-test",
@@ -52,6 +54,7 @@
     "levoit-core-600s-pet-hair-dander-odor-review",
     "levoit-core-600s-wildfire-smoke-pm25-test",
     "levoit-everestair-cadr-review",
+    "levoit-everestair-pet-hair-dander-odor-review",
     "levoit-everestair-wildfire-smoke-pm25-test",
     "levoit-vital-200s-cadr-review",
     "levoit-vital-200s-pet-hair-dander-odor-review",
@@ -88,6 +91,6 @@
     "winix-am80-pet-hair-dander-odor-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 29,
-  "last_run": "2026-12-22"
+  "total_runs": 30,
+  "last_run": "2026-12-23"
 }
