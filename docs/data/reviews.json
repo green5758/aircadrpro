@@ -784,5 +784,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-23",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "blueair-healthprotect-7470i-pet-hair-dander-odor-review",
+    "title": "Blueair HealthProtect 7470i for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "blueair-healthprotect-7470i",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-24",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "austin-air-healthmate-plus-pet-hair-dander-odor-review",
+    "title": "Austin Air HealthMate Plus for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "austin-air-healthmate-plus",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-24",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "alen-breathesmart-75i-pet-hair-dander-odor-review",
+    "title": "Alen BreatheSmart 75i for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "alen-breathesmart-75i",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-24",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]
