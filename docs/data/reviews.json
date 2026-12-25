@@ -811,5 +811,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-24",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "alen-breathesmart-45i-pet-hair-dander-odor-review",
+    "title": "Alen BreatheSmart 45i for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "alen-breathesmart-45i",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-25",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "medify-ma-50-pet-hair-dander-odor-review",
+    "title": "Medify MA-50 Medical Grade for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "medify-ma-50",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-25",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "medify-ma-40-pet-hair-dander-odor-review",
+    "title": "Medify MA-40 True HEPA H13 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "medify-ma-40",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-25",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]

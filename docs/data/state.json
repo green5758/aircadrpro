@@ -5,6 +5,7 @@
     "airdoctor-5500-cadr-review",
     "airdoctor-5500-wildfire-smoke-pm25-test",
     "alen-breathesmart-45i-cadr-review",
+    "alen-breathesmart-45i-pet-hair-dander-odor-review",
     "alen-breathesmart-45i-wildfire-smoke-pm25-test",
     "alen-breathesmart-75i-cadr-review",
     "alen-breathesmart-75i-pet-hair-dander-odor-review",
@@ -68,8 +69,10 @@
     "medify-ma-25-cadr-review",
     "medify-ma-25-wildfire-smoke-pm25-test",
     "medify-ma-40-cadr-review",
+    "medify-ma-40-pet-hair-dander-odor-review",
     "medify-ma-40-wildfire-smoke-pm25-test",
     "medify-ma-50-cadr-review",
+    "medify-ma-50-pet-hair-dander-odor-review",
     "medify-ma-50-wildfire-smoke-pm25-test",
     "oransi-mod-plus-cadr-review",
     "oransi-mod-plus-wildfire-smoke-pm25-test",
@@ -94,6 +97,6 @@
     "winix-am80-pet-hair-dander-odor-review",
     "winix-am80-wildfire-smoke-pm25-test"
   ],
-  "total_runs": 31,
-  "last_run": "2026-12-24"
+  "total_runs": 32,
+  "last_run": "2026-12-25"
 }
