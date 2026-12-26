@@ -838,5 +838,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-25",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "medify-ma-25-pet-hair-dander-odor-review",
+    "title": "Medify MA-25 Dual Intake for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "medify-ma-25",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-26",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "rabbit-air-a3-pet-hair-dander-odor-review",
+    "title": "Rabbit Air A3 Ultra Quiet for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "rabbit-air-a3",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-26",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "dyson-big-quiet-bp03-pet-hair-dander-odor-review",
+    "title": "Dyson Purifier Big+Quiet Formaldehyde BP03 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "dyson-big-quiet-bp03",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-26",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]
