@@ -865,5 +865,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-26",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "dyson-purifier-cool-tp07-pet-hair-dander-odor-review",
+    "title": "Dyson Purifier Cool TP07 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "dyson-purifier-cool-tp07",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-27",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "shark-neverchange-max-pet-hair-dander-odor-review",
+    "title": "Shark NeverChange Air Purifier MAX for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "shark-neverchange-max",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-27",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "airdoctor-3500-pet-hair-dander-odor-review",
+    "title": "AirDoctor 3500 UltraHEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "airdoctor-3500",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-27",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]
