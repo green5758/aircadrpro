@@ -892,5 +892,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-27",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "airdoctor-5500-pet-hair-dander-odor-review",
+    "title": "AirDoctor 5500 Commercial UltraHEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "airdoctor-5500",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-28",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "honeywell-hpa300-pet-hair-dander-odor-review",
+    "title": "Honeywell HPA300 True HEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "honeywell-hpa300",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-28",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "honeywell-insight-hpa5300b-pet-hair-dander-odor-review",
+    "title": "Honeywell InSight HPA5300B for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "honeywell-insight-hpa5300b",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-28",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]
