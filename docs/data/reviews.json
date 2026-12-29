@@ -919,5 +919,32 @@
     "category": "Pet Dander, Shedding Fur & Ammonia Odors",
     "date": "2026-12-28",
     "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "oransi-mod-plus-pet-hair-dander-odor-review",
+    "title": "Oransi Mod+ HEPA for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "oransi-mod-plus",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-29",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "puroair-240-pet-hair-dander-odor-review",
+    "title": "PuroAir 240 HEPA 14 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "puroair-240",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-29",
+    "scenario_slug": "pet-hair-dander-odor-review"
+  },
+  {
+    "slug": "puroair-400-pet-hair-dander-odor-review",
+    "title": "PuroAir 400 Large Room HEPA 14 for Multi-Pet Homes, Dander & Litter Odor",
+    "type": "scenario",
+    "product_id": "puroair-400",
+    "category": "Pet Dander, Shedding Fur & Ammonia Odors",
+    "date": "2026-12-29",
+    "scenario_slug": "pet-hair-dander-odor-review"
   }
 ]
