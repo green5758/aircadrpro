@@ -973,5 +973,32 @@
     "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
     "date": "2026-12-30",
     "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "levoit-core-600s-master-bedroom-sleep-noise-audit",
+    "title": "Levoit Core 600S Smart for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "levoit-core-600s",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2026-12-31",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "blueair-blue-pure-211i-max-master-bedroom-sleep-noise-audit",
+    "title": "Blueair Blue Pure 211i Max for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "blueair-blue-pure-211i-max",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2026-12-31",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "levoit-vital-200s-master-bedroom-sleep-noise-audit",
+    "title": "Levoit Vital 200S Smart for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "levoit-vital-200s",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2026-12-31",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
   }
 ]
