@@ -1000,5 +1000,32 @@
     "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
     "date": "2026-12-31",
     "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "iqair-healthpro-plus-master-bedroom-sleep-noise-audit",
+    "title": "IQAir HealthPro Plus for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "iqair-healthpro-plus",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2027-01-01",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "medify-ma-112-master-bedroom-sleep-noise-audit",
+    "title": "Medify MA-112 Medical Grade for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "medify-ma-112",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2027-01-01",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "coway-airmega-250-master-bedroom-sleep-noise-audit",
+    "title": "Coway Airmega 250 for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "coway-airmega-250",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2027-01-01",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
   }
 ]
