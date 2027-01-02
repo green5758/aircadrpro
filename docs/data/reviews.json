@@ -1027,5 +1027,32 @@
     "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
     "date": "2027-01-01",
     "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "coway-airmega-prox-master-bedroom-sleep-noise-audit",
+    "title": "Coway Airmega ProX for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "coway-airmega-prox",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2027-01-02",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "winix-5300-2-master-bedroom-sleep-noise-audit",
+    "title": "Winix 5300-2 True HEPA for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "winix-5300-2",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2027-01-02",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
+  },
+  {
+    "slug": "winix-am80-master-bedroom-sleep-noise-audit",
+    "title": "Winix AM80 True HEPA for Master Bedrooms: Sleep Noise (dBA) & Light Test",
+    "type": "scenario",
+    "product_id": "winix-am80",
+    "category": "Bedroom Sleep Acoustics & Dark-Room Comfort",
+    "date": "2027-01-02",
+    "scenario_slug": "master-bedroom-sleep-noise-audit"
   }
 ]
